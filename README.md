@@ -1,5 +1,25 @@
 ![MasterHead](https://user-images.githubusercontent.com/86270481/214122618-1bf43327-cdef-456e-81fe-fc71a9070c07.gif)
-<h2 align="center">Hello !! 🌋 I'm Pyae Phyoe Maung.</h2>
+<h2 align="center">⚡ Hi, I'm Pyae Phyoe Maung!</h2>
+
+<h3 align="center">Not Just Writing Code. Engineering Possibilities. 🚀</h3>
+
+<p align="center">
+  🧑‍💻 Full Stack Developer
+  &nbsp;|&nbsp;
+  🛠️ Tech Explorer
+  &nbsp;|&nbsp;
+  🧠 Problem Solver
+</p>
+
+<p align="center">
+  From frontend pixels to backend logic, I enjoy turning complex ideas into simple, powerful applications.
+  <br/>
+  Learning, experimenting, and building my way toward becoming a better Software Engineer.
+</p>
+
+<p align="center">
+  <i>while(alive) { learn(); build(); improve(); }</i>
+</p>
 
 ###
 
